@@ -15,7 +15,7 @@
 [![iOS 17+](https://img.shields.io/badge/iOS-17%2B-lightgrey)](#установка-на-iphone)
 [![Цена](https://img.shields.io/badge/цена-бесплатно-success)](#сколько-это-стоит)
 
-### [⬇︎ Скачать для Mac](https://github.com/alvlsk12345/scribla-releases/releases/latest/download/Scribla-1.0.5.dmg) &nbsp;·&nbsp; [ Установить на iPhone](https://apps.apple.com/app/id6800086470) &nbsp;·&nbsp; [scribla.io](https://scribla.io)
+### [⬇︎ Скачать для Mac](https://github.com/alvlsk12345/scribla-releases/releases/latest/download/Scribla-1.0.6.dmg) &nbsp;·&nbsp; [ Установить на iPhone](https://apps.apple.com/app/id6800086470) &nbsp;·&nbsp; [scribla.io](https://scribla.io)
 
 [English](README.en.md) · [История версий](CHANGELOG.md) · [Все выпуски](https://github.com/alvlsk12345/scribla-releases/releases)
 
@@ -85,15 +85,15 @@ Scribla — клавиатура: переключились на неё и на
 
 | | |
 |---|---|
-| Версия | **1.0.5** (сборка 22) |
+| Версия | **1.0.6** (сборка 23) |
 | Система | macOS 14 и новее, Apple Silicon и Intel |
 | Размер | 25,2 МБ |
-| SHA-256 | `50f152680340e6b02944a23fe922164720ddeeed8a601d14cd5685c19eaf13b9` |
+| SHA-256 | `2e074f587b67c154ca3458ea05b875e6b50c1c8824e9f8e2871dfbeb49b89037` |
 
 Отпечаток проверяется одной строкой:
 
 ```bash
-shasum -a 256 ~/Downloads/Scribla-1.0.5.dmg
+shasum -a 256 ~/Downloads/Scribla-1.0.6.dmg
 ```
 
 Установленное приложение само проверяет обновления и ставит их, приняв образ
@@ -117,7 +117,7 @@ shasum -a 256 ~/Downloads/Scribla-1.0.5.dmg
 
 | | Свежая версия | Где брать | Что изменилось |
 |---|---|---|---|
-| **Mac** | 1.0.5 | [GitHub Releases](https://github.com/alvlsk12345/scribla-releases/releases/latest) · [scribla.io](https://scribla.io/download/Scribla.dmg) | [CHANGELOG](CHANGELOG.md#mac) |
+| **Mac** | 1.0.6 | [GitHub Releases](https://github.com/alvlsk12345/scribla-releases/releases/latest) · [scribla.io](https://scribla.io/download/Scribla.dmg) | [CHANGELOG](CHANGELOG.md#mac) |
 | **iPhone** | 1.2.1 | [App Store](https://apps.apple.com/app/id6800086470) | [CHANGELOG](CHANGELOG.md#iphone) |
 
 Как это устроено: каждый выпуск для Mac получает тег `mac-v<версия>` и релиз
