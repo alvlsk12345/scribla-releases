@@ -8,6 +8,14 @@ Newest first. Mac builds live right here, in the
 
 ## Mac
 
+### 1.0.7 — 30 December 2026 ([image](https://github.com/alvlsk12345/scribla-releases/releases/tag/mac-v1.0.7))
+
+New in Settings: English terms. Add words like KPI, term sheet or EBITDA, and Scribla will catch them more often in Russian speech and write them in Latin letters. One button adds a ready-made business set. Recognition is slower with a list; without one the speed is the same as before.
+
+Russian speech is now recognised by a new model, GigaAM v4. It downloads by itself after the update (247 MB), and the previous model keeps working until then.
+
+Text polishing no longer turns personal letters into business ones: "Hi mum!" stays as you said it.
+
 ### 1.0.6 — 21 September 2026 ([image](https://github.com/alvlsk12345/scribla-releases/releases/tag/mac-v1.0.6))
 
 While you dictate, Scribla now mutes your Mac so radio, music and videos from the speakers stay out of the text. You still hear the start signal, and the sound comes back right after recording. If your Mac was muted before you started, it stays muted. The switch is in Settings, under Dictation.
